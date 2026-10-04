@@ -5,7 +5,7 @@ Here we want to make the Internet more exciting and make sure Artificial Intelli
 
 [Ami app](https://github.com/aichakorovaev-oss/Ami-app) :  Recommendation Engine integrating AI for better mental health  
 
-[Taar Explorer app](https://github.com/aichakorovaev-oss/taar-explorer-app)  : Stimulating the web with an image to surface everything it evokes using multimodal AI analysis
+[Taar Explorer app](https://github.com/aichakorovaev-oss/taar-explorer-app)  : Visual Web Surfer using multimodal AI analysis
 
 [Les Contemplations app](https://github.com/aichakorovaev-oss/les-contemplations-app) : 3D Virtual Art Gallery Personalized by AI to match user contemplative desire
 
