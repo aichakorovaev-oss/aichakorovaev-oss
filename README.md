@@ -3,7 +3,7 @@ Here we want to make the Internet more exciting and make sure Artificial Intelli
 
 **AI is integrated in apps to be more than a chatbot assistant.**
 
-[Ami app](https://github.com/aichakorovaev-oss/Ami-app) :  Recommendation Engine integrating AI for better mental health  
+[Ami app](https://github.com/aichakorovaev-oss/Ami-app) :  Recommendation Engine that takes your feelings into account by integrating AI (for better mental health)  
 
 [Taar Explorer app](https://github.com/aichakorovaev-oss/taar-explorer-app)  : Visual Web Surfer using multimodal AI analysis
 
